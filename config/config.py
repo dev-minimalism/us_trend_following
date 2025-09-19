@@ -1,0 +1,4 @@
+import os
+
+TELEGRAM_TOKEN = os.getenv("US_TREND_FOLLOW_TELEGRAM_BOT_TOKEN")
+CHAT_ID = os.getenv("US_TREND_FOLLOW_CHAT_ID")
