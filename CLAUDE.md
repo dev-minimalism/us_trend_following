@@ -9,7 +9,7 @@ A NASDAQ large-cap momentum strategy: two standalone backtest scripts plus a lon
 ## Commands
 
 ```bash
-pip install -r requirements.txt   # note: a raw `pip freeze` that includes unrelated system packages (koji, fedora_messaging, ...); the real deps are yfinance, pandas, numpy, matplotlib, seaborn, pytz, python-telegram-bot
+pip install -r requirements.txt   # direct dependencies only, pinned
 
 # Live signal bot (runs forever, checks every 4h; Ctrl+C to stop)
 export US_TREND_FOLLOW_TELEGRAM_BOT_TOKEN=...

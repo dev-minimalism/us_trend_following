@@ -37,10 +37,8 @@ git clone https://github.com/dev-minimalism/us-trend-following.git
 cd us-trend-following
 python -m venv .venv
 source .venv/bin/activate
-pip install yfinance pandas numpy matplotlib seaborn pytz python-telegram-bot
+pip install -r requirements.txt
 ```
-
-`requirements.txt`로도 설치할 수 있지만, 이 프로젝트와 무관한 패키지가 일부 포함되어 있습니다.
 
 ## 사용법
 
