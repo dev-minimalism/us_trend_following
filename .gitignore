@@ -1,3 +1,7 @@
 /.venv/
 /.idea/
 /report/*.*
+__pycache__/
+*.py[cod]
+/log/*
+!/log/.gitkeep
