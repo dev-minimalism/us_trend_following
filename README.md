@@ -1,4 +1,4 @@
-# us-trend-following
+# US Trend Following 
 
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![yfinance](https://img.shields.io/badge/yfinance-410093)](https://pypi.org/project/yfinance/)
